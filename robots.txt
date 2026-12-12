@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /assets/
 
-Sitemap: https://teocreations.pages.dev/sitemap.xml
+Sitemap: https://www.vorenstudio.com/sitemap.xml

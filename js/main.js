@@ -99,7 +99,7 @@
       const next = current === "dark" ? "light" : "dark";
       updateThemeUI(next);
       try {
-        localStorage.setItem("teo-theme", next);
+        localStorage.setItem("voren-theme", next);
       } catch (e) {}
     });
   }
